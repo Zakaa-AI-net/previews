@@ -1,0 +1,12 @@
+ZAKAA PREVIEW PAGE - record
+===========================
+Folder: p-3v8c
+Drawing no.: ZK-PV-013
+Published: 2026-12-21
+Takedown due: 2026-12-26  (five days after the first message is sent;
+              if sending slips, takedown = send date + 5 days)
+Takedown action: delete the p-3v8c/ folder from this repo (the page then 404s)
+Host: GitHub Pages, public repo Zakaa-AI-net/previews, one opaque folder per page
+Company identity: held in the private map on our side, deliberately not written here
+Rules honoured: preview banner at the top of the page, no ratings strip, no project
+              photos, no counts, no certificates, no prices, no contact forms.
