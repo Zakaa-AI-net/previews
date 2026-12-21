@@ -1,0 +1,311 @@
+<!-- ZAKAA PREVIEW PAGE TEMPLATE (design approved 21 Dec 2026)
+     Placeholders: العشرى للمقاولات القاهرة – بولاق أبو العلا مقاولات {{PHONE_E164}} (+20...)
+     {{PHONE_E164_DIGITS}} (20101...) {{PHONE_DISPLAY}} (0101 989 4438)
+     ZK-PV-006 2026-12-21. Replace the three <li> services with ones
+     matching the company activity. Keep the top preview banner, the noindex
+     tag, the services note, and the absence of photos, counts, ratings,
+     certificates, prices and forms.
+-->
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>العشرى للمقاولات — صفحة معاينة من Zaka2</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="صفحة معاينة تعريفية من Zaka2. مش الموقع الرسمي لشركة العشرى للمقاولات.">
+<meta name="theme-color" content="#f6f3ec">
+<style>
+  :root{
+    --paper:#f6f3ec;
+    --ink:#1d2b33;
+    --ink-2:#4a5c66;
+    --line:#c9c0ae;
+    --grid:rgba(28,78,99,.055);
+    --grid-2:rgba(28,78,99,.11);
+    --blue:#1c4e63;
+    --red:#a8402f;
+    --wa:#1f6b50;
+    --sans:"SF Arabic","Segoe UI","Noto Kufi Arabic","Noto Naskh Arabic",Tahoma,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Courier New",monospace;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    padding:0 0 28px;
+    background-color:var(--paper);
+    background-image:
+      linear-gradient(to right,var(--grid) 1px,transparent 1px),
+      linear-gradient(to bottom,var(--grid) 1px,transparent 1px),
+      linear-gradient(to right,var(--grid-2) 1px,transparent 1px),
+      linear-gradient(to bottom,var(--grid-2) 1px,transparent 1px);
+    background-size:10px 10px,10px 10px,50px 50px,50px 50px;
+    color:var(--ink);
+    font-family:var(--sans);
+    line-height:1.55;
+  }
+  a{color:inherit}
+
+  /* ---------- preview banner ---------- */
+  .banner{
+    position:sticky;top:0;z-index:50;
+    background:var(--ink);
+    color:#fdfbf5;
+    border-bottom:3px solid var(--red);
+    padding:9px 12px 10px;
+    display:flex;gap:10px;align-items:center;
+    box-shadow:0 2px 0 rgba(29,43,51,.18);
+  }
+  .stamp{
+    flex:0 0 auto;
+    border:2px solid var(--red);
+    color:#fff;
+    background:var(--red);
+    font-family:var(--mono);
+    font-size:11px;
+    letter-spacing:.12em;
+    padding:5px 7px;
+    line-height:1.1;
+    text-align:center;
+    transform:rotate(-3deg);
+    border-radius:2px;
+  }
+  .stamp b{display:block;font-size:12px;letter-spacing:.04em}
+  .banner p{margin:0;font-size:13px;line-height:1.45}
+  .banner p b{font-weight:700}
+  .banner small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.06em;opacity:.72;margin-top:2px}
+
+  /* ---------- sheet ---------- */
+  .sheet{
+    max-width:640px;
+    margin:16px auto 0;
+    padding:0 12px;
+  }
+  .frame{
+    position:relative;
+    border:2px solid var(--ink);
+    background:rgba(255,255,255,.42);
+    padding:14px 14px 0;
+  }
+  .frame::before{
+    content:"";
+    position:absolute;inset:5px;
+    border:1px solid var(--line);
+    pointer-events:none;
+  }
+  .cross{position:absolute;width:11px;height:11px;pointer-events:none}
+  .cross::before,.cross::after{content:"";position:absolute;background:var(--ink)}
+  .cross::before{inset:5px 0 auto 0;height:1px}
+  .cross::after{inset:0 5px 0 auto;width:1px}
+  .c1{top:-2px;right:-2px}
+  .c2{top:-2px;left:-2px}
+  .c3{bottom:-2px;right:-2px}
+  .c4{bottom:-2px;left:-2px}
+
+  .meta-row{
+    display:flex;justify-content:space-between;gap:8px;
+    font-family:var(--mono);font-size:10px;letter-spacing:.06em;
+    color:var(--ink-2);text-transform:uppercase;
+    border-bottom:1px solid var(--line);
+    padding-bottom:7px;
+  }
+  .meta-row span{direction:ltr}
+
+  h1{
+    margin:14px 0 6px;
+    font-size:clamp(27px,8.6vw,38px);
+    line-height:1.18;
+    font-weight:800;
+    letter-spacing:-.2px;
+  }
+  .kicker{
+    display:inline-block;
+    font-family:var(--mono);font-size:10px;letter-spacing:.14em;
+    color:var(--blue);border:1px solid var(--blue);
+    padding:2px 6px;border-radius:2px;margin-bottom:2px;
+    direction:ltr;
+  }
+  .sub{margin:0;font-size:16px;color:var(--ink-2)}
+  .sub b{color:var(--ink);font-weight:700}
+  .sub.area{font-size:14.5px;margin-top:2px;letter-spacing:.01em}
+
+  /* dimension line */
+  .dim{display:block;width:100%;height:auto;margin:10px 0 4px;overflow:visible}
+  .dim line,.dim path{stroke:var(--blue);stroke-width:1}
+  .dim text{fill:var(--blue);font-family:var(--mono);font-size:9.5px;letter-spacing:.04em}
+
+  /* ---------- contact ---------- */
+  .label{
+    display:flex;align-items:center;gap:7px;
+    font-family:var(--mono);font-size:10px;letter-spacing:.16em;
+    color:var(--ink-2);text-transform:uppercase;
+    margin:20px 0 9px;
+  }
+  .label::before{content:"";width:7px;height:7px;background:var(--blue);flex:0 0 auto}
+  .label::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  .actions{display:grid;gap:9px}
+  .btn{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    min-height:58px;padding:10px 14px;
+    text-decoration:none;
+    border:2px solid var(--ink);
+    background:#fff;
+    box-shadow:3px 3px 0 rgba(29,43,51,.14);
+    transition:transform .06s ease;
+  }
+  .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(29,43,51,.14)}
+  .btn .t{display:flex;flex-direction:column;gap:1px}
+  .btn .t b{font-size:17px;font-weight:800;line-height:1.2}
+  .btn .t span{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;direction:ltr;color:var(--ink-2)}
+  .btn .ico{flex:0 0 auto;width:30px;height:30px}
+  .btn.wa{background:#f2f8f4;border-color:var(--wa)}
+  .btn.wa .t b{color:var(--wa)}
+  .btn.wa .ico{stroke:var(--wa)}
+  .btn.call .ico{stroke:var(--blue)}
+  .note{font-size:11.5px;color:var(--ink-2);margin:8px 0 0}
+
+  /* ---------- services ---------- */
+  ul.svc{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  ul.svc li{
+    display:grid;grid-template-columns:38px 1fr;gap:11px;align-items:start;
+    border:1px solid var(--line);background:rgba(255,255,255,.55);
+    padding:11px 12px;
+  }
+  ul.svc svg{width:34px;height:34px;stroke:var(--blue);fill:none;stroke-width:1.3}
+  ul.svc b{display:block;font-size:15.5px;font-weight:700;margin-bottom:2px}
+  ul.svc p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.5}
+
+  /* ---------- explainer ---------- */
+  .explain{
+    margin:22px 0 0;
+    border:1px dashed var(--ink-2);
+    padding:12px;
+    font-size:13px;
+    background:rgba(255,255,255,.5);
+  }
+  .explain b{display:block;font-size:13.5px;margin-bottom:5px}
+  .explain ul{margin:0;padding-inline-start:16px}
+  .explain li{margin:3px 0;color:var(--ink-2)}
+
+  /* ---------- title block ---------- */
+  .titleblock{
+    margin:18px -14px 0;
+    border-top:2px solid var(--ink);
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    font-size:11px;
+  }
+  .titleblock div{
+    padding:7px 12px;
+    border-bottom:1px solid var(--line);
+    border-inline-start:1px solid var(--line);
+  }
+  .titleblock div:nth-child(odd){border-inline-start:0}
+  .titleblock span{
+    display:block;font-family:var(--mono);font-size:9px;letter-spacing:.1em;
+    color:var(--ink-2);text-transform:uppercase;margin-bottom:1px;
+  }
+  .titleblock b{font-weight:700;font-size:11.5px}
+  .sign{
+    grid-column:1 / -1;display:flex;justify-content:space-between;align-items:center;
+    gap:10px;background:var(--ink);color:#fdfbf5;border-bottom:0!important;
+    font-family:var(--mono);font-size:10px;letter-spacing:.08em;
+  }
+  .sign b{font-family:var(--sans);font-size:11px;letter-spacing:0}
+  .foot{
+    max-width:640px;margin:12px auto 0;padding:0 12px;
+    font-size:11px;color:var(--ink-2);text-align:center;
+  }
+  .foot span{direction:ltr;font-family:var(--mono)}
+</style>
+</head>
+<body>
+
+<div class="banner" role="note" aria-label="تنبيه: صفحة معاينة من Zaka2">
+  <div class="stamp"><b>معاينة</b>PREVIEW</div>
+  <div>
+    <p><b>الصفحة دي معاينة من Zaka2 — مش الموقع الرسمي للشركة.</b></p>
+    <small>preview by Zaka2 &middot; not the official site</small>
+  </div>
+</div>
+
+<main class="sheet">
+  <div class="frame">
+    <i class="cross c1"></i><i class="cross c2"></i><i class="cross c3"></i><i class="cross c4"></i>
+
+    <div class="meta-row">
+      <span>ZK-PV-006</span>
+      <span>2026-12-21</span>
+      <span>1:1</span>
+    </div>
+
+    <span class="kicker">CONTRACTING</span>
+    <h1>العشرى للمقاولات</h1>
+    <p class="sub"><b>مقاولات</b></p>
+    <p class="sub area">القاهرة – بولاق أبو العلا</p>
+
+    <svg class="dim" viewBox="0 0 300 34" aria-hidden="true">
+      <line x1="1" y1="6" x2="1" y2="26"/>
+      <line x1="299" y1="6" x2="299" y2="26"/>
+      <line x1="1" y1="16" x2="299" y2="16"/>
+      <path d="M1 16 L9 12 L9 20 Z" fill="#1c4e63" stroke="none"/>
+      <path d="M299 16 L291 12 L291 20 Z" fill="#1c4e63" stroke="none"/>
+      <text x="150" y="10" text-anchor="middle">الاسم والمنطقة والنشاط زي ما بيظهروا في البحث</text>
+    </svg>
+
+    <div class="label">التواصل المباشر</div>
+    <div class="actions">
+      <a class="btn call" href="mailto:mahmoudelashry@rocketmail.com" aria-label="مراسلة على البريد الإلكتروني mahmoudelashry@rocketmail.com">
+        <span class="t"><b>مراسلة</b><span style="direction:ltr">mahmoudelashry@rocketmail.com</span></span>
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 6.5h18v11H3z"/><path d="M3 7l9 6 9-6"/>
+        </svg>
+      </a>
+    </div>
+    <p class="note">مفيش رقم موبايل مسجّل للشركة في البيانات المنشورة، فالزرار بيوصل على البريد المسجّل.</p>
+
+    <div class="label">الخدمات</div>
+    <ul class="svc">
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 28h26"/><path d="M6 28V14l10-7 10 7v14"/><path d="M13 28v-8h6v8"/><path d="M6 14h20"/></svg>
+        <div><b>إنشاءات ومباني</b><p>أعمال الهيكل الخرساني والبناء والتسليم.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 27h24"/><path d="M8 27V17h16v10"/><path d="M11 17v-4h10v4"/><path d="M14 27v-5h4v5"/><path d="M4 12h24"/></svg>
+        <div><b>تشطيبات</b><p>محارة وبلاط ودهانات ونجارة، وتسليم الوحدة جاهزة.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 26l6-6"/><path d="M9 22l7-7"/><path d="M13 18l6-6 4 4-6 6z"/><path d="M22 6l4 4"/><path d="M18 10l4 4"/><path d="M4 28h6"/></svg>
+        <div><b>ترميم وتدعيم</b><p>ترميم وصيانة وتدعيم للمباني القائمة.</p></div>
+      </li>
+    </ul>
+    <p class="note">الخدمات مكتوبة على أساس نشاط الشركة المسجّل: إنشاءات ومقاولات. أي بند بيتعدّل أو بيتشال على طول.</p>
+
+    <div class="explain">
+      <b>إيه اللي في الصفحة دي بالظبط؟</b>
+      <ul>
+        <li>اسم الشركة ونشاطها ومنطقتها زي ما بيظهروا في البحث على جوجل.</li>
+        <li>زرار اتصال وزرار واتساب على رقم الشركة المنشور، بيفتحوا على الموبايل مباشرة.</li>
+        <li>مفيش صور مشاريع ولا أرقام إنجازات ولا شهادات ولا أسعار — مفيش حاجة بتتنسب للشركة من غير موافقتها.</li>
+        <li>الصفحة معاينة مؤقتة من Zaka2، وبتتشال بعد ٥ أيام من إرسالها.</li>
+      </ul>
+    </div>
+
+    <div class="titleblock">
+      <div><span>Project</span><b>صفحة تعريفية — معاينة</b></div>
+      <div><span>Drawing no.</span><b>ZK-PV-006</b></div>
+      <div><span>Company</span><b>العشرى للمقاولات</b></div>
+      <div><span>Date</span><b>2026-12-21</b></div>
+      <div><span>Area</span><b>القاهرة – بولاق أبو العلا</b></div>
+      <div><span>Sheet</span><b>1 / 1</b></div>
+      <div class="sign"><b>صفحة معاينة من Zaka2 — مش الموقع الرسمي للشركة</b><span>ZAKA2</span></div>
+    </div>
+  </div>
+</main>
+
+<p class="foot">صفحة معاينة مؤقتة · بتتشال بعد ٥ أيام من إرسالها · <span>zakaa-ai.net</span></p>
+
+</body>
+</html>
