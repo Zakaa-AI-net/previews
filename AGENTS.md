@@ -1,33 +1,52 @@
 # AGENTS.md
 
+## What this is
+
 Public preview pages Zakaa builds for prospective clients. One folder per preview, one page per folder, published straight from `main` by GitHub Pages at `https://zakaa-ai-net.github.io/previews/<folder>/`.
 
 The folders are generated output. Do not treat this repository as a codebase: there is no build, no test, no application, and no shared stylesheet.
 
-## How a preview is produced
+## Stack
 
-1. Copy `template-preview.html` to a new folder named `p-xxxx` (four letters or digits, matching the existing folders), as `index.html`.
-2. Replace every placeholder: `{{COMPANY_NAME}}`, `{{AREA}}`, `{{ACTIVITY}}`, `{{PHONE_E164}}`, `{{PHONE_E164_DIGITS}}`, `{{PHONE_DISPLAY}}`, `{{DRAWING_NO}}`, `{{PUBLISH_DATE}}`.
-3. Replace the three `<li>` services with ones that match the company's activity.
-4. Keep the top preview banner, the `noindex, nofollow` tag, the services note, and the absence of photos, counts, ratings, certificates, prices and forms. Those omissions are the design, not an oversight.
+- Static HTML only, one file per preview, with inline CSS and no JavaScript.
+- No build, no dependencies, no package manager. GitHub Pages serves the repository as it is.
 
-## What `template-preview.html` is
+## Entry points
 
-The approved design (21 Dec 2026) and the only source of the layout: self-contained HTML with inline CSS, the paper grid, the Arabic type stack, the two contact buttons and the preview banner. A folder is a filled copy of it. To change the design, change the template and republish the folders that need it. Never restyle a single folder.
+- `template-preview.html` the approved design (21 Dec 2026) and the only source of the layout.
+- `p-xxxx/index.html` one published preview. The folder name is four letters or digits.
+- `README.md` one line. This file is the contract.
 
-## Taking a preview down
+## Run
 
-Delete the folder from `main`. Pages republishes on the push and the URL stops resolving. Nothing else references a preview folder, so there is nothing else to clean up.
+- Nothing to build or install. To look at a preview, open its `index.html` in a browser, or serve the repository root with any static file server and open `/p-xxxx/`.
 
-## Rules
+## Test
 
-- One `index.html` per folder, self-contained. No shared assets, no second file, no external JS or fonts.
-- Do not hand-edit a published folder beyond filling the placeholders.
-- Every page stays `noindex, nofollow`. A preview must never be presented as the company's official site; the banner and the description line say so.
-- The repository is public. A page carries only what the client approved for the preview: no internal notes, no pricing, no contract terms, no customer lists, no analytics.
-- The repository README is one line. This file is the contract.
+- No test suite. Before publishing, check the page at phone and desktop widths and confirm three things: the preview banner is at the top, the `noindex, nofollow` meta is present, and the page is still a single self-contained file.
+
+## Deploy
+
+- GitHub Pages serves `main`. A push publishes, usually within a minute.
+- To take a preview down, delete its folder and push. The URL stops resolving; nothing else references the folder, so there is nothing else to clean up.
+
+## Conventions
+
+- Produce a preview by copying `template-preview.html` to a new `p-xxxx/index.html`, then replacing every placeholder: `{{COMPANY_NAME}}`, `{{AREA}}`, `{{ACTIVITY}}`, `{{PHONE_E164}}`, `{{PHONE_E164_DIGITS}}`, `{{PHONE_DISPLAY}}`, `{{DRAWING_NO}}`, `{{PUBLISH_DATE}}`.
+- Replace the three `<li>` services with ones that match the company's activity.
+- Keep the preview banner, the `noindex` tag, the services note, and the absence of photos, counts, ratings, certificates, prices and forms. Those omissions are the design, not an oversight.
+- Never hand-edit a published folder beyond filling the placeholders, and never add a shared asset or a second file: each preview stays one self-contained `index.html`.
+- Change the design in the template, then republish the folders that need it. Never restyle a single folder.
+- This repository is public. A page carries only what the client approved for the preview: no internal notes, no pricing, no contract terms, no customer lists, no analytics.
+- A preview is never presented as the company's official site. The banner and the description line say so.
 
 ## Current state
 
 - Active. Newest preview 2026-12-21; 22 preview folders on `main`.
-- The served page is the source of truth. If a folder and the template disagree, the template is right and the folder is stale.
+- If a folder and the template disagree, the template is right and the folder is stale.
+
+## Pointers
+
+- `template-preview.html` the design and the placeholder list.
+- `p-xxxx/` the published previews.
+- `README.md` one line.
