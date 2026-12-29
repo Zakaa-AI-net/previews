@@ -42,7 +42,7 @@ The folders are generated output. Do not treat this repository as a codebase: th
 
 ## Current state
 
-- Active. Newest preview 2026-12-21; 22 preview folders on `main`.
+- Active. Newest preview 2026-12-29; 11 preview folders on `main`.
 - If a folder and the template disagree, the template is right and the folder is stale.
 
 ## Pointers
@@ -54,3 +54,7 @@ The folders are generated output. Do not treat this repository as a codebase: th
 ## Scoped exception, 29 Dec 2026
 
 For the `p-a7v2`, `p-b9k4`, and `p-c6m8` previews for الأهرام للمقاولات only, free-licensed construction photos and one Pexels background video are allowed because the owner asked for them directly in Telegram voice note 300102366. Keep the files local under each preview folder, and record Pexels source pages, file URLs, and license in `CREDITS.md`, not on the pages. Treat all stock imagery as illustrative, not as company project evidence. This one-off exception does not change the photo-free default. Future previews remain photo-free unless the user says otherwise.
+
+## Scoped exception 2, 29 Dec 2026
+
+For the `p-n4t8`, `p-h6w3`, and `p-d2q9` previews for شركة المهندس إبراهيم سليمان للمقاولات only, the same exception applies: one Pexels background video and free-licensed construction photos are allowed because the owner asked for them directly in Telegram message 302732003 ("استخدم فيديو في خلفية الهيرو او صور ليها علاقة بالشركة او النشاط"). Media stays local in each preview folder, sources and creators are recorded in `CREDITS.md`, and every page labels its media as illustrative, not the company's projects. These three previews run for 14 days: takedown due 2027-01-12. This does not change the photo-free default for future previews.
