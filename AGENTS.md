@@ -50,3 +50,7 @@ The folders are generated output. Do not treat this repository as a codebase: th
 - `template-preview.html` the design and the placeholder list.
 - `p-xxxx/` the published previews.
 - `README.md` one line.
+
+## Scoped exception, 29 Dec 2026
+
+For the `p-a7v2`, `p-b9k4`, and `p-c6m8` previews for الأهرام للمقاولات only, free-licensed construction photos and one Pexels background video are allowed because the owner asked for them directly in Telegram voice note 300102366. Keep the files local under each preview folder, and record Pexels source pages, file URLs, and license in `CREDITS.md`, not on the pages. Treat all stock imagery as illustrative, not as company project evidence. This one-off exception does not change the photo-free default. Future previews remain photo-free unless the user says otherwise.
