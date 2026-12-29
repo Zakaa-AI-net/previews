@@ -33,7 +33,9 @@ a{color:inherit;text-decoration:none}
 .tagline{display:flex;justify-content:space-between;align-items:center;gap:10px;
   font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#5d574c;
   border-bottom:3px solid var(--ink);padding-bottom:8px}
-.big{margin:18px 0 0;font-weight:900;line-height:1.02;letter-spacing:0;color:transparent;-webkit-text-stroke:2.5px var(--ink)}
+.big{margin:18px 0 0;font-weight:900;line-height:1.02;letter-spacing:0}
+.big span{display:block}
+.big .a{font-size:clamp(64px,21vw,150px);color:transparent;-webkit-text-stroke:2.5px var(--ink)}
 .big .b{font-size:clamp(64px,21vw,150px);color:var(--ink)}
 .big .c{font-size:clamp(20px,6.4vw,40px);font-weight:800;letter-spacing:-.01em;margin-top:14px;line-height:1.15}
 .big .c em{font-style:normal;background:var(--org);padding:2px 8px;display:inline-block;transform:rotate(-1.4deg)}
@@ -86,7 +88,8 @@ a{color:inherit;text-decoration:none}
   box-shadow:6px 6px 0 rgba(18,18,15,.16);transition:transform .16s,box-shadow .16s}
 .svc article:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 rgba(18,18,15,.2)}
 .svc .n{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--org);font-weight:700}
-.svc h3{margin:4px 0 6px;font-size:clamp(20px,5.6vw,25px);font-weight:900;letter-spacing:0;font-size:14px;color:#3f3b33;line-height:1.75}
+.svc h3{margin:4px 0 6px;font-size:clamp(20px,5.6vw,25px);font-weight:900;letter-spacing:0}
+.svc p{margin:0;font-size:14px;color:#3f3b33;line-height:1.75}
 .svc .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .svc .chips span{font-size:11px;font-weight:700;border:2px solid var(--ink);padding:1px 7px;background:var(--paper)}
 
