@@ -1,0 +1,16 @@
+ZAKAA PREVIEW PAGE - record
+===========================
+Folder: p-h6w3
+Drawing no.: ZK-PV-022
+Published: 2026-12-29
+Takedown due: 2027-01-12  (fourteen days after the first message is sent;
+              if sending slips, or the client picks one and the link is sent
+              to him again, takedown = that send date + 14 days)
+Takedown action: delete the p-h6w3/ folder from this repo (the page then 404s)
+Host: GitHub Pages, public repo Zakaa-AI-net/previews, one opaque folder per page
+Company identity: held in the private map on our side, deliberately not written here
+Rules honoured: preview banner at the top of the page, noindex/nofollow, a line saying
+              this is not the company's official site, no counts, no certificates,
+              no prices, no contact forms. Media: Pexels stock video and photos,
+              labelled on every page as illustrative and not the company's projects;
+              creators and sources recorded in CREDITS.md (scoped exception 2, AGENTS.md).
