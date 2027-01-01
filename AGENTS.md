@@ -42,7 +42,7 @@ The folders are generated output. Do not treat this repository as a codebase: th
 
 ## Current state
 
-- Active. Newest preview 2026-12-29; 11 preview folders on `main`.
+- Active. Newest preview 2027-01-02; 14 preview folders on `main`.
 - If a folder and the template disagree, the template is right and the folder is stale.
 
 ## Pointers
@@ -58,3 +58,7 @@ For the `p-a7v2`, `p-b9k4`, and `p-c6m8` previews for الأهرام للمقا�
 ## Scoped exception 2, 29 Dec 2026
 
 For the `p-n4t8`, `p-h6w3`, and `p-d2q9` previews for شركة المهندس إبراهيم سليمان للمقاولات only, the same exception applies: one Pexels background video and free-licensed construction photos are allowed because the owner asked for them directly in Telegram message 302732003 ("استخدم فيديو في خلفية الهيرو او صور ليها علاقة بالشركة او النشاط"). Media stays local in each preview folder, sources and creators are recorded in `CREDITS.md`, and every page labels its media as illustrative, not the company's projects. These three previews run for 14 days: takedown due 2027-01-12. This does not change the photo-free default for future previews.
+
+## Scoped exception 3, 2 Jan 2027
+
+For the `p-s8d4`, `p-t6w9`, and `p-b5k9` previews for شركة أبناء سعد للمقاولات العامة only, the owner asked for background video or imagery related to the company's activity (WhatsApp voice note, 2 Jan 2027, 00:00). Two of the three carry a Pexels background video and one carries a photo grid; media stays local in each preview folder, sources and creators are in `CREDITS.md`, and every page labels its media as illustrative, not the company's projects. These three run for 14 days: takedown due 2027-01-16, or the send date + 14 days if sending slips. No address or area is shown on these pages: public search found a Google Maps listing under the same name in El Hawamdeya, Giza, but nothing ties it to the prospect's phone number, so the area line is left out rather than guessed. This does not change the photo-free default for future previews.
