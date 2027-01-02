@@ -57,7 +57,7 @@ For the `p-a7v2`, `p-b9k4`, and `p-c6m8` previews for الأهرام للمقا�
 
 ## Scoped exception 2, 29 Dec 2026
 
-For the `p-n4t8`, `p-h6w3`, and `p-d2q9` previews for شركة المهندس إبراهيم سليمان للمقاولات only, the same exception applies: one Pexels background video and free-licensed construction photos are allowed because the owner asked for them directly in Telegram message 302732003 ("استخدم فيديو في خلفية الهيرو او صور ليها علاقة بالشركة او النشاط"). Media stays local in each preview folder, sources and creators are recorded in `CREDITS.md`, and every page labels its media as illustrative, not the company's projects. These three previews run for 14 days: takedown due 2027-01-12. This does not change the photo-free default for future previews.
+For the `p-n4t8`, `p-h6w3`, and `p-d2q9` previews for شركة المهندس إبراهيم سليمان للمقاولات only, the same exception applies: one Pexels background video and free-licensed construction photos are allowed because the owner asked for them directly in Telegram message 302732003 ("استخدم فيديو في خلفية الهيرو او صور ليها علاقة بالشركة او النشاط"). Media stays local in each preview folder, sources and creators are recorded in `CREDITS.md`, and every page labels its media as illustrative, not the company's projects. These three previews run for 5 days (owner corrected the window on 2 Jan 2027): takedown due 2027-01-03 on the publication date, or the send date + 5 days if the first send is later. This does not change the photo-free default for future previews.
 
 ## Scoped exception 3, 2 Jan 2027
 
