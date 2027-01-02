@@ -3,9 +3,11 @@ ZAKAA PREVIEW PAGE - record
 Folder: p-t6w9
 Drawing no.: ZK-PV-042
 Published: 2027-01-02
-Takedown due: 2027-01-07  (five days after the first message is sent;
-              if sending slips, or the client picks one and the link is sent
-              to him again, takedown = that send date + 5 days)
+Takedown due: five days after the first message is sent — no calendar date yet
+              (the window starts on the first send to the prospect. When that send
+              date is known: takedown = that date + 5 days. If sending slips, or the
+              client picks one and the link is sent to him again, the clock restarts
+              at that send.)
 Takedown action: delete the p-t6w9/ folder from this repo (the page then 404s)
 Host: GitHub Pages, public repo Zakaa-AI-net/previews, one opaque folder per page
 Company identity: held in the private map on our side, deliberately not written here
